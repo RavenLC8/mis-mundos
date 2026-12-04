@@ -434,6 +434,18 @@ legend,.lbl{font-weight:800;font-size:14px;margin-bottom:6px;display:block}
 .toast.on{visibility:visible;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){.toast{transition:none}}
 @media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}
+/* Celular y tablet: versión liviana para que la tarjeta gráfica no falle */
+@media (pointer:coarse){
+ body{background-image:none}
+ .cover{box-shadow:none;border:1px solid rgba(255,255,255,.22)}
+ .cover::before{opacity:.28}
+ .st.lit{filter:none}
+ .card,.entry,.pin,.col,.medal,.fg,.ecd{box-shadow:none}
+ .gi{content-visibility:auto;contain-intrinsic-size:auto 330px;contain:layout paint}
+ .grid{contain:layout paint}
+ .favb{box-shadow:none}
+ .fab{box-shadow:0 2px 6px rgba(10,30,60,.25)}
+}
 @media(max-width:700px){
 .nav{display:none}.brand h1{font-size:38px}.hero{max-width:100%;padding-bottom:18px}.top .in{padding-bottom:12px}
 .branch,.top.big .branch{width:92vw;opacity:.45;top:auto;bottom:-30px;right:-30px}
